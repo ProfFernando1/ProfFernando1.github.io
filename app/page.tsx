@@ -101,6 +101,17 @@ const projects = [
     imageAlt: 'Física no PSS da UFSM: três etapas para estudar no seu ritmo',
     action: 'Estudar para o PSS',
   },
+  {
+    number: '09',
+    kind: 'Laboratório maker',
+    title: 'IFMaker de Frederico Westphalen',
+    description: 'Conheça os equipamentos e os projetos do laboratório do IFFar e explore o espaço em uma visita 3D.',
+    href: '/ifmaker/index.html',
+    accent: 'orange',
+    image: '/ifmaker/modelo/previa-maquete.webp',
+    imageAlt: 'Vista da maquete digital do Laboratório IFMaker de Frederico Westphalen',
+    action: 'Conhecer o laboratório',
+  },
 ];
 
 const education = [

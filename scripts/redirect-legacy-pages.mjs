@@ -30,6 +30,7 @@ for (const { destination, file } of pages) {
 </head>
 <body>
   <p><a href="${destination}">Abrir a página no novo site de Fernando Coelho</a></p>
+  ${destination === origin + '/' ? '<p><a href="/ifmaker/index.html">Visitar o Laboratório IFMaker de Frederico Westphalen</a></p>' : ''}
 </body>
 </html>
 `, 'utf8');
