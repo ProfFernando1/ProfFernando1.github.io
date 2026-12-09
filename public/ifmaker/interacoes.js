@@ -26,16 +26,16 @@
     for (const year of years) {
       const count = year.querySelectorAll(".record:not([hidden])").length;
       year.hidden = count === 0;
-      year.querySelector(".year-count").textContent = count + (count === 1 ? " registro" : " registros");
+      year.querySelector(".year-count").textContent = count + (count === 1 ? " ficha" : " fichas");
       year.open = active && count > 0;
     }
     clear.hidden = !active;
     if (visible === 0) {
-      result.textContent = "Nenhum registro encontrado. Experimente outro termo ou limpe os filtros.";
+      result.textContent = "Nenhum resultado. Experimente outro termo ou limpe os filtros.";
     } else {
       result.textContent = active
-        ? visible + (visible === 1 ? " registro encontrado." : " registros encontrados.")
-        : records.length + " registros. Selecione um ano para consultar as fichas.";
+        ? visible + (visible === 1 ? " resultado." : " resultados.")
+        : "Escolha um ano para explorar os " + records.length + " projetos e atividades.";
     }
   }
   filterBar.hidden = false;
